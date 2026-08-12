@@ -1,0 +1,31 @@
+{
+  "film_title": "[FILM TITLE]",
+  "visuals": {
+    "composition": "Details",
+    "color_palette": "Details",
+    "lighting": "Details",
+    "camera_movement": "Details",
+    "failures": []
+  },
+  "audio": {
+    "dialogue_mixing": "Details",
+    "score": "Details",
+    "sound_design": "Details"
+  },
+  "editing_and_pacing": {
+    "cut_motivation": "Details",
+    "pacing_issues": [],
+    "redundant_scenes": []
+  },
+  "production_quality": {
+    "budget_limits": "Details",
+    "technical_errors": [],
+    "vfx_animation_consistency": "Details"
+  },
+  "scores": {
+    "cinematography_visual_design": 3,
+    "sound_and_score": 3,
+    "editing_and_pacing": 3,
+    "production_quality": 3
+  }
+}

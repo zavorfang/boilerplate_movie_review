@@ -1,0 +1,21 @@
+{
+  "film_title": "[FILM TITLE]",
+  "dimensions": {
+    "cinematography_visual_design": { "score": 3, "justification": "", "why_not_higher": "" },
+    "sound_and_score": { "score": 3, "justification": "", "why_not_higher": "" },
+    "screenplay_story_structure": { "score": 3, "justification": "", "why_not_higher": "" },
+    "character_performance": { "score": 3, "justification": "", "why_not_higher": "" },
+    "direction_cohesion": { "score": 3, "justification": "", "why_not_higher": "" },
+    "originality_thematic_depth": { "score": 3, "justification": "", "why_not_higher": "" },
+    "technical_production_quality": { "score": 3, "justification": "", "why_not_higher": "" }
+  },
+  "weighted_final_score": 3.0,
+  "fatal_flaws": [],
+  "strengths": [],
+  "verdict": "",
+  "audience_vs_objective": {
+    "objective_score": 3.0,
+    "audience_score": 3.0,
+    "delta_explanation": ""
+  }
+}

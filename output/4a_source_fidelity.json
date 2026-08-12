@@ -1,0 +1,19 @@
+{
+  "film_title": "[FILM TITLE]",
+  "part_1_character_voice": [],
+  "part_2_thematic_dna": [],
+  "part_3_dialogue": [],
+  "part_4_structural_fidelity": [],
+  "part_5_split_discourse": {
+    "defenders_case": "",
+    "critics_case": "",
+    "conclusion": ""
+  },
+  "confidence_levels": {
+    "character_voice": "medium",
+    "thematic_dna": "medium",
+    "dialogue": "medium",
+    "structural_fidelity": "medium",
+    "split_discourse": "medium"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "film_title": "[FILM TITLE]",
+  "technical_assessment": {
+    "cinematography_and_visual_design": "Synthesis of visual style, compositions, and color transitions.",
+    "audio_and_sound_design": "Synthesis of dialog quality, mixing, and score motifs.",
+    "editing_and_pacing": "Synthesis of structural pacing and rhythmic changes.",
+    "production_quality": "Detailed notes on errors, VFX consistency, and execution flaws."
+  },
+  "cross_chunk_findings": [],
+  "preliminary_scores": {
+    "cinematography": 3,
+    "sound_and_score": 3,
+    "editing_and_pacing": 3,
+    "production_quality": 3
+  }
+}

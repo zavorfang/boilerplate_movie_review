@@ -1,0 +1,24 @@
+{
+  "film_title": "[FILM TITLE]",
+  "runs_analyzed": 0,
+  "stage_1_technical": {},
+  "stage_2_narrative": {},
+  "stage_3_rating": {
+    "weighted_score": 3.0,
+    "fatal_flaws": [],
+    "strengths": []
+  },
+  "stage_4_fidelity_ambition": {},
+  "meta_confidence_report": {
+    "agreement_stats": {
+      "full_agreement": "0%",
+      "majority": "0%",
+      "contested": "0%"
+    },
+    "factual_conflicts": [],
+    "unverified_observations": [],
+    "highest_confidence_findings": [],
+    "lowest_confidence_findings": [],
+    "recommended_human_review_points": []
+  }
+}

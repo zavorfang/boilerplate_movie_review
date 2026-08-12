@@ -1,0 +1,15 @@
+{
+  "film_title": "[FILM TITLE]",
+  "part_1_internal_consistency": "",
+  "part_2_thematic_execution": "",
+  "part_3_dialogue_voice": "",
+  "part_4_genre_awareness": "",
+  "part_5_director_consistency": "",
+  "confidence_levels": {
+    "internal_consistency": "medium",
+    "thematic_execution": "medium",
+    "dialogue_voice": "medium",
+    "genre_awareness": "medium",
+    "director_consistency": "medium"
+  }
+}

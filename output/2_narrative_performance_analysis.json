@@ -1,0 +1,38 @@
+{
+  "film_title": "[FILM TITLE]",
+  "screenplay": {
+    "plot_summary": "Three-sentence clinical summary.",
+    "conflict_tension": "Details",
+    "screenplay_shortcuts": [],
+    "plot_holes": [],
+    "thematic_exploration": "Details",
+    "dialogue_naturalness": "Details"
+  },
+  "performances": {
+    "character_arcs": [],
+    "emotional_beats": "Details",
+    "weak_performances": [],
+    "utilitarian_characters": []
+  },
+  "direction": {
+    "directorial_mismatches": [],
+    "alternate_scene_direction": [],
+    "directorial_voice": "Details"
+  },
+  "originality": {
+    "unique_elements": "Details",
+    "distinctness_vs_content": "Details"
+  },
+  "scores": {
+    "screenplay_story_structure": 3,
+    "character_performance": 3,
+    "direction_cohesion": 3,
+    "originality_thematic_depth": 3
+  },
+  "confidence_scores": {
+    "screenplay": "medium",
+    "performances": "medium",
+    "direction": "medium",
+    "originality": "medium"
+  }
+}

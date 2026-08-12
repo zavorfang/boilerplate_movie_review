@@ -1,0 +1,34 @@
+{
+  "film_title": "[FILM TITLE]",
+  "chunk_number": 0,
+  "total_chunks": 0,
+  "timestamp_start": "00:00:00",
+  "timestamp_end": "00:00:00",
+  "observations": {
+    "visuals_and_cinematography": [
+      {
+        "timestamp": "00:00:00",
+        "description": "Observation details"
+      }
+    ],
+    "audio_and_sound": [
+      {
+        "timestamp": "00:00:00",
+        "description": "Observation details"
+      }
+    ],
+    "editing_and_pacing": [
+      {
+        "timestamp": "00:00:00",
+        "description": "Observation details"
+      }
+    ],
+    "narrative_events": [
+      {
+        "timestamp": "00:00:00",
+        "description": "Factual event details"
+      }
+    ],
+    "cross_chunk_flags": []
+  }
+}
